@@ -42,6 +42,22 @@ Copy this string and replace the *<password>* part with the password you created
 5. Open the code repository that you cloned, go to the server folder and create a new file **config.env** at **server/src/config.env**
 6. Copy the contents of **.env.example** into this file.
 7. For the variable MONGO_URI, assign the connection string with your password that you copied.
+Finally, your .env file should look something like
+```bash
+PORT=5000
+
+MONGO_URI=<YOUR URL HERE>
+MONGO_URI_TEST=mongodb://127.0.0.1:27017/test_clickup_db
+
+JWT_SECRET=AytvcUZfnJhaigKKJkjgkjGKJGkj
+JWT_EXPIRE=60min
+
+EMAIL_SERVICE=
+EMAIL_USERNAME=
+EMAIL_PASSWORD=
+EMAIL_FROM=
+
+```
 8. Install all dependencies using **yarn install** and start the server **yarn dev**
 9. If all steps were done properly, you should see something like the following in the terminal output
 
